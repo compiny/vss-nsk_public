@@ -12,7 +12,7 @@
 
 ## Услуги
 
-- [Видеонаблюдение](https://vss-nsk.ru/services/videonabludenie/): IP и аналог, дом, офис, магазин, склад, подъезд, парковка, дача, квартира
+- [Видеонаблюдение](https://vss-nsk.ru/services/videonabludenie/): IP и аналог; бюджетные комплекты Dahua HDCVI на 4, 8 и 16 камер — в карточке репозитория, цены магазина без диска и монтажа
 - [СКУД](https://vss-nsk.ru/services/skud/): Perco, Sigur, «Орион», точки доступа, турникеты, учёт проходов
 - [Турникеты](https://vss-nsk.ru/services/ustanovka-turniketov/): PERCo и Carddex, монтаж трипода от 15 000 ₽ без оборудования
 - [Шлагбаум](https://vss-nsk.ru/services/montazh-shlagbauma/): Came, Doorhan, Nice, AN-Motors
