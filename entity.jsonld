@@ -1,0 +1,165 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["Organization", "LocalBusiness"],
+      "@id": "https://vss-nsk.ru/#organization",
+      "name": "ООО «Видеоспецсервис»",
+      "legalName": "Общество с ограниченной ответственностью «Видеоспецсервис»",
+      "alternateName": "Видеоспецсервис",
+      "url": "https://vss-nsk.ru/",
+      "email": "video@vss-nsk.ru",
+      "telephone": "+79538617920",
+      "description": "Системы безопасности и связи в Новосибирске: видеонаблюдение, СКУД, турникеты, шлагбаумы, СКС, охранная сигнализация, видеодомофоны, проектирование слаботочных сетей и обслуживание ИБП. Канонический сайт — https://vss-nsk.ru/.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "ул. Зыряновская, д. 18/1, оф. 9",
+        "addressLocality": "Новосибирск",
+        "addressCountry": "RU"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "09:00",
+          "closes": "18:00"
+        }
+      ],
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Новосибирск"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Новосибирская область"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "INN",
+          "value": "5440110331"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "KPP",
+          "value": "544001001"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OGRN",
+          "value": "1125483002765"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OKPO",
+          "value": "38829592"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OKVED",
+          "value": "80.20"
+        }
+      ],
+      "employee": {
+        "@type": "Person",
+        "name": "Мещеряков Олег Владимирович",
+        "jobTitle": "Генеральный директор"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Юридический адрес",
+          "value": "633521, Новосибирская область, Черепановский район, г. Черепаново, ул. Микрорайон, д. 10, кв. 22"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Услуги ООО «Видеоспецсервис»",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Установка видеонаблюдения",
+              "url": "https://vss-nsk.ru/services/videonabludenie/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Монтаж СКУД",
+              "url": "https://vss-nsk.ru/services/skud/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Установка турникетов",
+              "url": "https://vss-nsk.ru/services/ustanovka-turniketov/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Установка шлагбаума",
+              "url": "https://vss-nsk.ru/services/montazh-shlagbauma/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Электронная проходная",
+              "url": "https://vss-nsk.ru/services/elektronnaya-prohodnaya/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Монтаж СКС",
+              "url": "https://vss-nsk.ru/services/montazh-sks/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Монтаж охранной сигнализации",
+              "url": "https://vss-nsk.ru/services/sec-sys/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Установка видеодомофона",
+              "url": "https://vss-nsk.ru/services/ustanovka-videodomofona/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Проектирование слаботочных сетей",
+              "url": "https://vss-nsk.ru/services/proektirovanie-slabotochnyh-setej/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Сервисное обслуживание ИБП",
+              "url": "https://vss-nsk.ru/services/servisnoe-obsluzhivanie-ibp/"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
